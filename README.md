@@ -1,17 +1,8 @@
-## Hi there 👋
+## Hi there, I'm <img width="598" height="20" alt="download" src="https://github.com/user-attachments/assets/3374d7e7-fac6-40a7-9e84-22e2135b4d2c" /> 👋
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dgthinh@proton.me) 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=yet-another-arch-user&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
+I'm a ***** student and love tech, I'm not aN EXpErT at introducing myself so that what I can say.
+
 ![](https://streak-stats.demolab.com/?user=yet-another-arch-user&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=yet-another-arch-user&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=yet-another-arch-user&theme=gruvbox&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox)
 
 ---
 [![](https://komarev.com/ghpvc/?username=yet-another-arch-user&icon=0&color=0)](https://visitcount.itsvg.in)
